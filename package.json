@@ -1,0 +1,11 @@
+{
+  "name": "english-companion",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "demo": "node scripts/demo-server.js",
+    "dev": "npx wrangler@4 dev",
+    "deploy": "npx wrangler@4 deploy",
+    "test": "node --test"
+  }
+}
